@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>สมัครสมาชิก - ตัวอย่างฟอร์ม HTML</title>
+</head>
+<body>
+
+  <h3>ข้อมูลเกี่ยวกับคุณ</h3>
+  <p>* กรุณาใส่ชื่อและนามสกุลให้ตรงตามบัตรประชาชน เพื่อประโยชน์ในการรับบัตร</p>
+
+    <fieldset>
+      <legend>ชื่อ</legend>
+      <p>
+        <input type="text" id="fullname" name="fullname"
+               required minlength="4" maxlength="30"
+               pattern="[a-zA-Zก-์\s]+"
+               title="กรุณาใส่ชื่อและนามสกุลให้ตรงตามบัตรประชาชน">
+      </p>
+    </fieldset>  
+
+    <fieldset>
+      <legend>นามสกุล</legend>
+      <p>
+        <input type="text" id="surname" name="surname"
+               required minlength="4" maxlength="30"
+               pattern="[a-zA-Zก-์\s]+"
+               title="กรุณาใส่ชื่อและนามสกุลให้ตรงตามบัตรประชาชน">
+      </p>
+    </fieldset> 
+    
+    <fieldset> 
+      <legend>อีเมล</legend>
+      <p>
+        <input type="email" id="email" name="email"
+               placeholder="name@gmail.com" required autocomplete="email">
+      </p>
+    </fieldset>
+
+    <fieldset>
+        <legend>หมายเลขโทรศัพท์</legend>
+        <p>
+        <input type="tel" id="phone" name="phone"
+               placeholder="0812345678" pattern="0[0-9]{9}"
+               title="ตัวเลข 10 หลัก ขึ้นต้นด้วย 0">
+        </p>
+    </fieldset>
+    <p>
+        <label for="birthdate">วันเกิด</label><br>
+        <input type="number" id="birthdate" name="birthdate"
+               placeholder="ระบุวัน"
+                max="31" min="1">
+               
+        <select name="month" class="month-select">
+            <option value="" disabled selected>ระบุเดือน</option>
+            <option value="1">มกราคม</option>
+            <option value="2">กุมภาพันธ์</option>
+            <option value="3">มีนาคม</option>
+            <option value="4">เมษายน</option>
+            <option value="5">พฤษภาคม</option>
+            <option value="6">มิถุนายน</option>
+            <option value="7">กรกฎาคม</option>
+            <option value="8">สิงหาคม</option>
+            <option value="9">กันยายน</option>
+            <option value="10">ตุลาคม</option>
+            <option value="11">พฤศจิกายน</option>
+            <option value="12">ธันวาคม</option>
+        </select>
+        <select name="year" class="year-select">
+            <option value="" disabled selected>ระบุปี</option>
+            <option value="1997">1997</option>
+            <option value="1998">1998</option>
+            <option value="1999">1999</option>
+            <option value="2000">2000</option>
+            <option value="2001">2001</option>
+            <option value="2002">2002</option>
+            <option value="2003">2003</option>
+            <option value="2004">2004</option>
+            <option value="2005">2005</option>
+            <option value="2006">2006</option>
+            <option value="2007">2007</option>
+            <option value="2008">2008</option>
+        </select>
+        
+        <p>เพศ<br>
+        <select id="gender" name="gender" class="gender-select">
+        <option value="" disabled selected>เลือก</option>
+        <option value="male">ชาย</option>
+        <option value="female">หญิง</option>
+        <option value="other">ไม่ระบุ</option>
+        </select>
+        </p>
+     <input type="hidden" name="source" value="html-class">
+
+    <p>
+      <input type="checkbox" id="accept-terms" name="accept_terms" value="yes" required>
+      <label for="accept-terms">ฉันตกลงและยอมรับ<a href="#" target="_blank">เงื่อนไขข้อตกลงการใช้บริการ และ นโยบายการคุ้มครองข้อมูลส่วนบุคคล</a> *</label>
+    </p>
+
+    <p>
+      <input type="checkbox" id="accept-marketing" name="accept_marketing" value="yes">
+      <label for="accept-marketing">ฉันยินยอมให้ข้อมูลส่วนบุคคล เพื่อรับข้อมูล ข่าวสาร โปรโมชัน หรือสิทธิพิเศษต่างๆ และเพื่อการพัฒนาบริการบนแพลตฟอร์มของ The Concert Application รวมถึงพันธมิตรทางธุกิจ<a href="#" target="_blank">รายละเอียดเพิ่มเติม</a> *</label>
+    </p>
+
+    <p>
+    <h6>* คุณสามารถถอนความยินยอมได้ทุกเมื่อ โดยส่งอีเมลมาที่ info@theconcert.com</h6>
+      <button type="submit">ยืนยัน</button>
+    </p>
+
+    
+        
+    
+    
+</body>
